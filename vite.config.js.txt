@@ -1,0 +1,15 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [
+    react({
+      jsxRuntime: "classic", // 👈 fuerza a usar React en cada archivo con JSX
+    }),
+  ],
+  base: "./", // 👈 importante para Netlify (sirve assets y rutas bien)
+  build: {
+    outDir: "dist", // 👈 carpeta de salida
+  },
+});
+

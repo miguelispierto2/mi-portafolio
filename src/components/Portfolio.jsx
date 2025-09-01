@@ -1,3 +1,5 @@
+import React from "react";
+
 const IMAGENES = [
   "imagenes/ejemplo1.jpg",
   "imagenes/ejemplo2.jpg",
